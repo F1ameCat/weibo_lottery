@@ -1,0 +1,77 @@
+{
+  "_说明": "改这里就行，不用动 py 文件。",
+  "url": "https://weibo.com/7494112682/Rvw8CiWxA",
+  "cookie": "_2A25GGmS6DeRhGeFK4lYQ8SzKwz6IHXVlVvhyrDV6PUJbktAbLUzVkW1NQtdJ0ZR9lfQVDeSXt-TmxBv59o5REMjR",
+  "target_uid": "6327175256",
+  "target_name": "小翼Eki-Morinori",
+  "prize_name": "5.2R*2、Eki特典券*3、Eki亲手拼的像素人 小号×5、Eki亲手拼的像素人 大号×1",
+  "prizes": [
+    {
+      "name": "5.2R*2",
+      "quantity": 2,
+      "multiplier": 1
+    },
+    {
+      "name": "Eki特典券*3",
+      "quantity": 3,
+      "multiplier": 1
+    },
+    {
+      "name": "Eki亲手拼的像素人 小号×5",
+      "quantity": 5,
+      "multiplier": 1
+    },
+    {
+      "name": "Eki亲手拼的像素人 大号×1",
+      "quantity": 1,
+      "multiplier": 1
+    }
+  ],
+  "winners": 11,
+  "candidate_multiplier": 1,
+  "pending_threshold": 2,
+  "seed": "",
+  "sleep": 1.5,
+  "max_pages": 200,
+  "limits": {
+    "name_keywords": [
+      "抽奖",
+      "锦鲤",
+      "福利",
+      "中奖",
+      "互粉",
+      "互关",
+      "羊毛",
+      "薅羊毛",
+      "转发抽",
+      "求中",
+      "转运",
+      "接推广"
+    ],
+    "bio_keywords": [
+      "抽奖",
+      "互粉",
+      "互关",
+      "接推广",
+      "合作私信",
+      "代发",
+      "推广",
+      "派奖",
+      "开奖"
+    ],
+    "follow_min": 1000,
+    "fans_max": 100,
+    "fans_low": 50,
+    "tiny_fans": 10,
+    "tiny_statuses": 5,
+    "follow_high": 2000
+  },
+  "_说明1": "必填：url 是微博链接（m.weibo.cn 或 weibo.com 都行），cookie 从浏览器复制。",
+  "_说明2": "cookie 只需要 SUB=... 这一段就够，粘整串也可以。",
+  "_说明3": "target_uid = 你要求参与者必须关注的那个账号的【数字uid】。",
+  "_说明4": "怎么看uid：打开那个账号主页，网址 weibo.com/u/1234567890 里的数字就是。",
+  "_说明5": "winners = 中奖人数；candidate_multiplier = 候选人数倍数（3 表示抽 3 倍的人去核对关注）。",
+  "_说明6": "seed 留空 = 自动生成（会打印出来，记得公布）；填了 = 完全可复现。",
+  "_说明7": "sleep 是每次请求间隔秒数。被抓得紧了就调大到 2.5 或 3。",
+  "_说明8": "粉丝数/关注数由程序自动逐人补抓（带缓存，重跑不重复请求，500 人约 10 分钟）。"
+}
